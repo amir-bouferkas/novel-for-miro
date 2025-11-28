@@ -1,1 +1,7 @@
 HELLO WORLD !
+lunch code :
+  - close all chrome progams (task manager)
+  - connect with
+  - execute in cmd :   & "C:\Program Files\Google\Chrome\Application\chrome.exe" --remote-debugging-port=9222 --user-data-dir="C:\Users\amiro\ChromeDebug" 
+  - in another cmd enter : C:\Users\amiro\OneDrive\Desktop\novel-downloader>
+  - run node downloader.js
